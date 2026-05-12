@@ -1,0 +1,6 @@
+env/
+.venv/
+envScriptsactivate/
+__pycache__/
+data/*.csv
+*.pyc
